@@ -1,0 +1,42 @@
+.amazon-link{
+    color: rgb(0, 113, 133);
+  }
+  .amazon-link:hover{
+    color: brown;
+  }
+  .title{
+    font-weight: bold;
+    font-size: 24px;
+  }
+  .price{
+    color: rgb(0, 118, 0);
+  }
+  .add-to-cart-button{
+    background-color: rgb(255, 216, 20);
+    border: none;
+    height: 36px;
+    width: 140px;
+    border-radius: 14px;
+    cursor: pointer;
+  }
+  .add-to-cart-button:hover{
+    background-color: rgb(255, 200, 0);
+  }
+  .add-to-cart-button:active{
+    opacity: 0.5;
+  }
+  .buy-now-button{
+    background-color: rgb(255, 164, 28);
+    border: none;
+    height: 36px;
+    width: 120px;
+    border-radius: 14px;
+    cursor: pointer;
+    margin-left: 8px;
+  }
+  .buy-now-button:hover{
+    background-color:rgb(255, 153, 28);
+  }
+  .buy-now-button:active{
+    opacity: 0.5;
+  }
