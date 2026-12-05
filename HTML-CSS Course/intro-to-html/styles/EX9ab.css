@@ -1,0 +1,14 @@
+.red-square{
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  display: inline-block;
+  margin-right: 20px;
+}
+.green-circle{
+  height: 100px;
+  width: 100px;
+  background-color: green;
+  border-radius: 60px;
+  display: inline-block;
+}
