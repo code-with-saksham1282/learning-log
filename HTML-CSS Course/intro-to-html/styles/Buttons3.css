@@ -1,0 +1,84 @@
+.back-button {
+  background-color : rgb(216, 208, 208); 
+  margin-right: 8px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 8px;
+  padding-left: 8px;
+  font-size: 16px;
+}
+.search-result {
+ color: rgb(122, 0, 128);
+ margin-right: 4px;
+ margin-left: 4px;
+ font-size: 18px;
+}
+.next-button {
+  background-color: rgb(216, 208, 208);
+  margin-left: 8px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 8px;
+  padding-left: 8px;
+  font-size: 16px;
+}
+.stretch-button {
+  background-color: green;
+  color: white;
+  cursor : pointer;
+  border: none;
+  margin-left: 8px;
+  padding : 8px 10px;
+  /* height: 35px;
+  width:80x; */
+  transition: padding-top 0.8s,
+      padding-bottom 0.8s,
+      padding-left 0.8s,
+      padding-right 0.8s;
+  /*transition: transform 0.4s;*/
+  /* transition: padding-right 0.2s, padding-bottom 0.2s; */
+  /*transition: height 0.4s, width 0.4s;*/
+}
+/*Stretch*/
+.stretch-button:hover {
+  /*transform: scale(1.4);*/
+  /* padding-bottom: 12px; */
+  /* padding-right: 16px; */
+  /* height: 55px;
+  width:90px; */
+  padding : 18px 36px;
+}
+.three-Dclick-button {
+  background-color: green;
+  border: none;
+  margin-left: 8px;
+  color: white;
+  padding: 10px 20px; /* top/bottom left/right */
+  box-shadow: 0 5px 0 darkgreen;
+  cursor: pointer;
+}
+.three-Dclick-button:active{
+  box-shadow: 0 2px 0 darkgreen; 
+  transform: translateY(3px); /* Moves the button down by 3px when clicked */
+}
+.margin-padding-button {
+  background-color: green;
+  color: white;
+  border: none;
+  font-size: 18px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  transition: padding 0.15s,
+   margin 0.15s;
+}
+.margin-padding-button:hover {
+  padding-left: 25px;
+  padding-right: 25px;
+  margin-left: 0px;
+  margin-right: 0px;
+}
