@@ -1,0 +1,63 @@
+  .tahoma {
+    font-family: Tahoma;
+    font-weight: bold;
+    font-size: 20px;
+  }
+  .arial-deal {
+    font-family: Arial;
+    width: 295px;
+    font-weight:bold;
+    font-size: 20px;
+    line-height: 26px;
+  }
+  .sales{
+    font-style:italic; 
+    font-weight: lighter;
+    color: red;
+    font-size: 18px;
+  }
+  .verdana-title {
+    font-family: verdana;
+    font-weight: bold;
+    width: 229px;
+    margin-bottom: 3px;
+  }
+  .sub-title{
+    margin-top: 0;
+    color: rgb(100, 100, 100);
+    font-family: verdana;
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .content {
+    font-family: verdana;
+    width: 300px;
+    line-height: 22px;
+    margin-bottom: 18px;
+  }
+  .Get-Started-button{
+    background-color: green;
+    color: white;
+    font-family: verdana;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+  }
+  .Arial-title{
+    font-family: Arial;
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    margin-bottom: 18px;
+  }
+  .sub-heading{
+    text-align: center;
+    font-family: Arial;
+    margin-bottom: 18px;
+  }
+  .link {
+    text-align: center;
+    font-family: Arial;
+    color: rgb(58, 108, 199);
+  }
