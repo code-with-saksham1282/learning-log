@@ -1,0 +1,18 @@
+p{
+  font-family: Montserrat;
+  text-align: center;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+.title{
+  font-weight: bold;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+.touch{
+  text-decoration: underline;
+}
+.touch:hover{
+  cursor: pointer;
+}
+
