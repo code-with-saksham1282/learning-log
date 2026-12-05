@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Booleans
+    </title>
+  </head>
+  <body>
+    <script>
+      // console.log(typeof true);
+      // console.log(5<9);
+      // console.log(5>9);
+      /* console.log(5 == '5.00'); In Js == is called the loose equality operator. and === is called strict equality operator.
+      === checks both value and data type without performing type coercion. */
+      // We generally prefer `===` over `==` in JavaScript because `==` performs type coercion before comparison.
+
+      // For example, in `5 == '5.00'`, JavaScript converts the string `'5.00'` into the number `5` and then compares the values. Therefore, the result is `true`.
+
+      // However, `===` checks both the value and the data type without converting one type into another. Therefore, `5 === '5.00'` returns `false`This same applies to != as well to !== .
+      // console.log(5 === '5');
+      // console.log(5 !== '5');
+      // console.log(0>3-2); // Comparison operators have lesser priority than math operators. So, 3-2 is evaluated first and then compared with 0.
+      // if(true){
+      //   console.log('This is true');
+      // }
+      // else{
+      //   console.log('This is false');
+      // }
+      // const age = 18;
+      // if(age>=18){
+      //   console.log('You are eligible to vote');
+      // }
+      // else{
+      //   console.log('You are not eligible to vote');
+      // }
+      /*
+      console.log(true && false);
+      console.log(0.2 >= 0 && 0.2 < 1 / 3);
+
+      console.log(true || false);
+      console.log(!false);
+      */
+    //  if(0){
+    //   console.log('truthy');
+    //  }
+    //  const carQuantity = 6;
+    //  if(carQuantity){
+    //   console.log('Cart has products');
+    //  }
+      // console.log(!0);
+      // console.log('text'/5); // NaN is a special value in Js which is used to represent a value that is not a number. It is of type number. It is the only value in Js which is not equal to itself. So, NaN === NaN returns false.
+      // console.log(NaN === NaN);
+      // let variable1;
+      // console.log(variable1); //one thing is that we can only use this syntax with let and var. We can't use this syntax with const because const variables must be initialized at the time of declaration. So, if we try to declare a const variable without initializing it, we will get a syntax error. 
+       // undefined is a special value in Js which is used to represent a variable that has been declared but has not yet been assigned a value. It is of type undefined. It is equal to itself. So, undefined === undefined returns true. //
+      // console.log(undefined === undefined);
+      // But we can use this syntax with const if we initialize it with undefined.
+      // const variable2 = undefined;
+      // console.log(variable2);
+
+      /* Shortcuts for IF- statements
+         1- Ternary operator? :
+        //  2- Logical AND operator &&
+         2- Guard Operator &&
+         3- Default operator ||
+      */
+
+     /* Truthy and Falsy Values
+      1- Falsy values are values that are considered false when evaluated in a boolean context. In JavaScript, the following values are considered falsy:
+        - false
+        - 0 (zero)
+        - "" (empty string)
+        - null
+        - undefined
+        - NaN (Not a Number)
+      2- Truthy values are all values that are not falsy. In other words, any value that is not one of the above falsy values is considered truthy. This includes:
+        - true
+        - any non-zero number (positive or negative)
+        - any non-empty string
+        - any object or array
+        - any function
+      */
+    const result = true ? 'truthy' : 'falsy';  
+    console.log(result);
+    // Short circuit evaluation 
+    // When we use the AND operator like this, we called it the Guard operator(uses &&).
+    false && console.log('This will not be printed because the first operand is false');
+    true && console.log('This will be printed because the first operand is true');
+   // Just like the ternary operator we can also save the Guard operator in a variable 
+   const message = true && 'Hello!';
+   console.log(message);
+   // Default operator
+    </script>
+  </body>
+</html>
