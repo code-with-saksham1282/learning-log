@@ -1,0 +1,34 @@
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 18px;
+    text-align: center;
+  }
+/* .tweet-header {
+    margin-bottom: 5px;
+  }
+  .tweet-author {
+    font-weight: bold;
+  }
+  .tweet-info {
+    color: rgb(100, 100, 100);
+  } */
+.free-code-camp{
+  font-weight: bold; 
+  margin-bottom: 5px;
+}
+.faded{
+  color: rgb(100, 100, 100); 
+  font-weight: lighter;
+  margin-bottom: 5px;
+}
+.tweet{
+  width: 600px;
+  line-height: 25px;
+  margin-bottom: 20px;
+}
+.twitter-handle {
+  color: rgb(29, 155, 240);
+  cursor: pointer;
+}
