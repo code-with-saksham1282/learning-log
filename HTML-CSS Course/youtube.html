@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Youtube.com Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+      .thumbnail{
+        /* height:300px; */
+      /*  width: 300px;  in images width is the same as max-width, so it will not stretch the image if it is smaller than 300px and height is automatically calculated to maintain the shape */
+        /*object-fit: cover;  this property is used to maintain the aspect ratio(means the image will cover the entire area without being distorted or stretched) of the image and cover the entire area of the element
+        i.e maintains the shape of the image */
+       /* object-fit:contain;  this property is used to maintain the aspect ratio of the image and contain the entire image within the element without being distorted or stretched
+        whether it is covering the entire area or not(in simple terms we can say that the entire image is going to shrink until it fits within the element)*/
+        /* border-width: 2px;
+        object-position: bottom; /* this property is used to position the image within the element when it is not covering the entire area of the element */  
+        /* border-style: solid;
+        border-color: #ccc; */
+        width: 100%;
+      }
+      p{
+        font-family: Roboto;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      .title{
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        margin-bottom: 12px;
+      }
+      .video-author,
+      .Views{
+        color: rgb(96, 96, 96);
+        font-size: 12px;
+        line-height: 18px;
+      }
+       .search-box{
+        display: block;
+      }
+    .video-info-grid{
+      display: grid;
+      grid-template-columns: 50px 1fr;
+    }
+      .profile-picture{
+        width: 40px;
+        border-radius: 50%;
+      }
+      .video-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 16px;
+        row-gap: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <input class="search-box" type="text" placeholder="Search">
+    <div class="video-grid">
+    <div class="video-preview">
+     <div>
+      <img class="thumbnail" src="thumbnails/thumbnail-1.webp"> <!--img is also a void element(which does not require a closing tab)-->
+    <!---the img element has its own properties that are specific to an image -->
+     </div>
+     <div class="video-info-grid">
+      <div class="channel-picture">
+        <img class="profile-picture" src="Channel-Pictures/channel-1.jpeg">
+      </div>
+      <div class="video-info">
+        <p class="title">
+          Talking Tech and AI with Google CEO Sundar Pichai!
+       </p>
+       <p class="video-author">
+          Marques Brownlee
+      </p>
+      <p class="Views">
+          3.4M views &#183 6 months ago
+      </p>
+      </div>
+     </div>
+    </div>
+    <div class="video-preview">
+     <div>
+      <img class="thumbnail" src="thumbnails/thumbnail-2.webp"> <!--img is also a void element(which does not require a closing tab)-->
+    <!---the img element has its own properties that are specific to an image -->
+     </div>
+     <div class="video-info-grid">
+      <div class="channel-picture">
+        <img class="profile-picture" src="Channel-Pictures/channel-2.jpeg">
+      </div>
+      <div class="video-info">
+        <p class="title">
+          Try Not To Laugh Challenge #9
+       </p>
+       <p class="video-author">
+          Markiplier
+      </p>
+      <p class="Views">
+          19M views · 4 years ago
+      </p>
+      </div>
+     </div>
+    </div>
+    <div class="video-preview">
+     <div>
+      <img class="thumbnail" src="thumbnails/thumbnail-3.webp"> 
+     </div>
+     <div class="video-info-grid">
+      <div class="channel-picture">
+        <img class="profile-picture" src="Channel-Pictures/channel-3.jpeg">
+      </div>
+      <div class="video-info">
+        <p class="title">
+          Crazy Tik Toks Taken Moments Before DISASTER
+       </p>
+       <p class="video-author">
+          SSSniperWolf
+      </p>
+      <p class="Views">
+          12M views · 1 year ago
+      </p>
+      </div>
+     </div>
+    </div>
+    <div class="video-preview">
+     <div>
+      <img class="thumbnail" src="thumbnails/thumbnail-4.webp"> <!--img is also a void element(which does not require a closing tab)-->
+    <!---the img element has its own properties that are specific to an image -->
+     </div>
+     <div class="video-info-grid">
+      <div class="channel-picture">
+        <img class="profile-picture" src="Channel-Pictures/channel-4.jpeg">
+      </div>
+      <div class="video-info">
+        <p class="title">
+          The Simplest Math Problem No One Can Solve - Collatz Conjecture
+       </p>
+       <p class="video-author">
+          Veritasium
+      </p>
+      <p class="Views">
+          18M views · 4 months ago
+      </p>
+      </div>
+     </div>
+    </div>
+    <div class="video-preview">
+     <div>
+      <img class="thumbnail" src="thumbnails/thumbnail-5.webp"> <!--img is also a void element(which does not require a closing tab)-->
+    <!---the img element has its own properties that are specific to an image -->
+     </div>
+     <div class="video-info-grid">
+      <div class="channel-picture">
+        <img class="profile-picture" src="Channel-Pictures/channel-5.jpeg">
+      </div>
+      <div class="video-info">
+        <p class="title">
+          Kadane's Algorithm to Maximum Sum Subarray Problem
+       </p>
+       <p class="video-author">
+          CS Dojo
+      </p>
+      <p class="Views">
+          519K views · 5 years ago
+      </p>
+      </div>
+     </div>
+    </div>
+    <div class="video-preview">
+     <div>
+      <img class="thumbnail" src="thumbnails/thumbnail-6.webp"> <!--img is also a void element(which does not require a closing tab)-->
+    <!---the img element has its own properties that are specific to an image -->
+     </div>
+     <div class="video-info-grid">
+      <div class="channel-picture">
+        <img class="profile-picture" src="Channel-Pictures/channel-6.jpeg">
+      </div>
+      <div class="video-info">
+        <p class="title">
+          Anything You Can Fit In The Circle I&#39ll Pay For
+       </p>
+       <p class="video-author">
+          MrBeast
+      </p>
+      <p class="Views">
+          141M views · 1 year ago
+      </p>
+      </div>
+     </div>
+    </div>
+  </div>
+  </body>
+</html>
