@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Variables</title>
+  </head>
+  <body>
+    <script>
+      // The three ways to create variables in Js are let, const and var(used in older Js code) let and var are similar but var has some issues with block scoping and hoisting. So, we generally prefer let over var.
+      let variable1 = 3;
+      console.log(variable1);
+      const calc = 2*2; // So by default we use const and if we want to reassign the value then we should use let   
+      console.log(calc);
+      console.log(variable1+calc);
+      console.log(calc+5);
+      let result = calc +2;
+      console.log(result);
+      /* Variable Name Restrictions
+       1-  Can't use Special words Example: let
+       2-  Can't start with a number. but can be used in middle and at the end. ex - let na2me, let name3
+       3-  Can't use special characters except: $, _. ex- let $name= 3;, let _name = 2;*/
+      let msg = 'hello';
+      console.log(msg); console.log(';');
+      variable1 = 5;
+      console.log(variable1);
+      variable1 = variable1+1;
+      console.log(variable1);
+
+      const variable2 = 3;
+      var variable3 = 3;
+      console.log(typeof 5);
+      console.log(typeof variable2);
+      console.log(typeof msg);
+      console.log(typeof 'hello');
+    </script>
+  </body>
+</html>
