@@ -1,0 +1,31 @@
+input{
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-size: 16px;
+  border-color: rgb(200, 200, 200);
+}
+.first-name,
+.last-name{
+  width: 148px;
+}
+.email{
+  display: block;
+  width: 300px
+}
+.sign-up{
+  width: 300px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(47, 127, 231);
+  color: white;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  font-weight: bold;
+
+}
