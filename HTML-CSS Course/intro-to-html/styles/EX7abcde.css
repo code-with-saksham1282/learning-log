@@ -1,0 +1,44 @@
+body {
+  background-color: lightyellow;
+}
+.Warrior{
+        width: 200px;
+        border-radius: 8px;
+        margin-right: 10px;
+      }
+.ancient{
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        object-position: center;
+        margin-right: 10px;
+      }
+.asnt{
+        height: 200px;
+        width: 200px;
+        object-fit: cover;
+        border-radius: 100px;
+        object-position: center;
+      }
+.Search-box{
+        font-size: 18px; 
+        border-radius: 6px;
+        border-style: solid;
+        margin-top: 10px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        width: 160px;
+        cursor: pointer;
+        margin-right: 5px;
+}
+.Google-search{
+      width: 200px;
+      border: none;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      border-radius: 8px;
+      box-shadow: 0 2px 0 rgb(226, 225, 225);
+      cursor: pointer;
+    }      
+
+       
