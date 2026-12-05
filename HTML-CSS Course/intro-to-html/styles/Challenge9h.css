@@ -1,0 +1,32 @@
+div{
+  text-align: center;
+}
+img{
+  width: 200px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+input{
+ border: none;
+ border-radius: 30px;
+ width: 500px;
+ font-size: 16px; 
+ padding-top: 12px;
+ padding-bottom: 12px;
+ padding-left: 16px;
+ padding-right: 16px;
+ box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+ margin-bottom: 30px;
+}
+.google-button{
+  background-color: rgb(245, 245, 245);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: none;
+  font-size: 15px;
+}
+.search-button{
+  margin-right: 10px;
+}
