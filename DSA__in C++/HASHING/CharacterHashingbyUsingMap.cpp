@@ -1,7 +1,10 @@
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
-    map<char, int> mpp;
+    // - Use unordered_map when you need faster searching and don't need sorted keys.
+    // - Use map when you need keys in sorted order or ordered operations like lower_bound().
+    unordered_map<char, int> mpp;
+    // map<char, int> mpp;
     string s;
     cin>>s;
     for (int i = 0; i <s.size(); i++)
