@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Objects</title>
+  </head>
+  <body>
+    <script>
+  /* An object let us group multiple values together
+  Let us use multiple values together*/
+
+  /*    const product = { // Object
+      // property <- name: 'socks', -> value
+      // and it is property-value Pair
+        name: 'socks', 
+        price: 1400
+      };
+      console.log(product);
+      console.log(product.name);
+      console.log(product.price);
+      product.name = 'Rockers Pizza';
+      console.log(product);
+// If we want to add a new property to the object
+      product.newProperty = true;
+      console.log(product);
+// If we want to dlt any property
+      delete product.name;
+      console.log(product);   
+      delete product.newProperty; 
+      console.log(product);    
+      */
+     /*
+      const product2 = {
+        attire: 'Formal',
+        upper: 'Shirt',
+        lower: 'Pent',
+        ['delivery-time'] : '1 Day',
+        //  'delivery-time' : '1 Day', // means the same
+        rating: { // Nested object
+          stars: 4.5,
+          count: 90
+        },
+        fun: function func1(){
+          console.log("Function inside object");
+        }
+      };
+      console.log(product2);
+      delete product2.lower;
+      console.log(product2);
+      console.log(product2.rating);
+      console.log(product2.rating.stars);
+      console.log(product2.attire);
+      console.log(product2['attire']);
+      console.log(product2['delivery-time']);
+      console.log(typeof console);
+      console.log(typeof console.log); // log is a function defined inside an object named console
+      // Method = Function inside object
+     //  Math.random() -> Object+Function So it is a Method
+     product2.fun();
+
+     // Conversion from JS object to JSON
+      console.log(JSON.stringify(product2));
+      // As it does not include func(JSON does not support functions) it is a string.
+      console.log(typeof JSON.stringify(product2));
+    
+     // Conversion from JSON object to JS Object
+      const jsonString = JSON.stringify(product2);
+      console.log(JSON.parse(jsonString)); // 1-JSON.parse : built-in JSON object 
+      // Variables are temporary(as if we refresh/close the page, all the variables are deleted)
+      // 2-Next Built in Object: localStorage
+      // saves values more permanently
+      // localstorage only supports strings
+      */
+
+      /*     <--AUTO-BOXING-->
+        JavaScript automatically converts primitive values to objects when we try to access properties or methods on them. This is known as auto-boxing. For example, when we call the length property on a string, JavaScript automatically converts the string to a String object so that we can access its properties and methods. 
+        It works with other primitive types as well, such as numbers and booleans. But it gives an error when we try to access properties or methods on null or undefined, as they cannot be converted to objects. 
+      
+      */
+      console.log('hello'.length); // like here JS automatically converts the string to a String object so that we can access its properties and methods.
+      console.log('hello'.toUpperCase());
+      // Objects are reference types, which means that when we assign an object to a variable, we are actually assigning a reference to the object in memory, rather than a copy of the object itself. This means that if we modify the object through one variable, the changes will be reflected in all other variables that reference the same object.
+      const obj1 = {
+        message: 'Hello',
+      };
+      const obj2 = obj1; // obj2 is a reference to the same object in memory as obj1
+      console.log(obj1.message); // O/P: Hello
+      obj2.message = 'Hi'; // Modifying the object throught obj2
+      console.log(obj1); // O/P: { message: 'Hi' }
+      console.log(obj2); // O/P: { message: 'Hi' }
+      obj1.message = 'Hello again'; // Modifying the object through obj1
+      console.log(obj1); // O/P: { message: 'Hello again' }
+      const obj3 = {
+        message: 'Hello again'
+      };
+      console.log(obj3===obj1);
+      console.log(obj2===obj1);
+      // Remember, when we compare two objects stored inside variables using the strict equality operator (===) , we are comparing their references in memory, not their contents. Therefore, even if two objects have the same properties and values, they will not be considered equal unless they reference the same object in memory.
+
+       const obj4 = {
+        message: 'GOOD JOB!',
+         price: 3999 // property name cannot start with a capital letter, but it is not a good practice to use capital letters in property names. It is better to use camelCase or snake_case for property names.
+      };
+    //  const message= obj4.message;
+
+     // Destructing property is a shortcut for extracting values from objects and assigning them to variables. It allows us to extract multiple properties from an object and assign them to variables in a single line of code.
+      //           OR
+     const {message,price} = obj4;
+     console.log(message);
+     console.log(price);
+
+     // SHORTHAND PROPERTY
+     obj5 = {
+      // message: message
+      message,
+      // method: function func1(){
+      //   console.log('method');
+      // }
+      // OR
+      method(){
+        console.log('method');
+      }
+      
+     };
+     console.log(obj5);
+     obj5.method();
+     // Shorthand property is a feature in JavaScript that allows us to create an object with properties that have the same name as the variables we are using to assign their values. Instead of writing out the property name and value separately, we can use shorthand property syntax to create an object with properties that have the same name as the variables we are using to assign their values.
+     
+
+    </script>
+  </body>
+</html>
